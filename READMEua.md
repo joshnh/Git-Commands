@@ -8,6 +8,7 @@ Git Команди
 - [বাংলা সংস্করণ](READMEbn.md)
 - [हिन्दी अनुवाद](READMEhi.md)
 - [Українська версія](READMEua.md)
+- [فارسی](READMEfa.md)
 
 ___
 

@@ -8,6 +8,7 @@
 - [বাংলা সংস্করণ](READMEbn.md)
 - [हिन्दी अनुवाद](READMEhi.md)
 - [العربية](READMEar.md)
+- [فارسی](READMEfa.md)
 
 ___
 
