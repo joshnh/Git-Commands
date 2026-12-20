@@ -8,6 +8,7 @@ Git Əmrləri
 - [Azərbaycanca versiya](READMEaz.md)
 - [বাংলা সংস্করণ](READMEbn.md)
 - [हिन्दी अनुवाद](READMEhi.md)
+- [فارسی](READMEfa.md)
 
 ___
 

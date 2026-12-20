@@ -13,6 +13,7 @@
 - [Deutsch](READMEger.md)
 - [Українська](READMEua.md)
 - [मराठी](READMEmr.md)
+- [فارسی](READMEfa.md)
 
 ___
 

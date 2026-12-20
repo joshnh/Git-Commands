@@ -1,3 +1,21 @@
+अनुवादित आवृत्त्या
+=================
+
+- [English version (original)](README.md)
+- [Versão em português](READMEpt.md)
+- [Versión en español](READMEes.md)
+- [Türkçe versiyon](READMEtr.md)
+- [Azərbaycanca versiya](READMEaz.md)
+- [বাংলা সংস্করণ](READMEbn.md)
+- [हिन्दी अनुवाद](READMEhi.md)
+- [العربية](READMEar.md)
+- [Deutsch](READMEger.md)
+- [Українська версія](READMEua.md)
+- [मराठी](READMEmr.md)
+- [فارسی](READMEfa.md)
+
+___
+
 घेणे किंवा प्रकल्प बनवणे 
 | Command                                             | Description                                           |
 |-----------------------------------------------------|-------------------------------------------------------|
